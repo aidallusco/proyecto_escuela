@@ -11,6 +11,7 @@ $array = array (
      "curso"=>5
 );
 $this->db->insert("profesores",$array);
-//:)
+
+// prueba de git
    }
    }
