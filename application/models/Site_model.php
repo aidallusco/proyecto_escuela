@@ -12,6 +12,7 @@ $array = array (
 );
 $this->db->insert("profesores",$array);
 
-// prueba de git
+// prueba de git&&&67u576464567yfdcw 
+
    }
    }
